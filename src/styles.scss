@@ -1,0 +1,9 @@
+/* Angular Material theme (simple): use a prebuilt theme */
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Inter, Roboto, Arial, sans-serif; background: #0b1023; color: #e5e7eb; }
+mat-card.card { background: #111827; color: #e5e7eb; }
+.mat-mdc-table { background: #0f172a; }
+.mat-mdc-header-row, .mat-mdc-row { color: #e5e7eb; }
+.mat-mdc-button, .mat-mdc-raised-button, .mat-mdc-stroked-button { text-transform: none; }
